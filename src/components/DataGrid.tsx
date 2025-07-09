@@ -77,4 +77,3 @@ export const DataGrid: React.FC<DataGridProps> = ({ rows, onUpdateCell, onAddRow
     </div>
   );
 };
-

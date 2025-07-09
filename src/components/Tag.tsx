@@ -18,4 +18,3 @@ export const Tag: React.FC<TagProps> = ({ value, type }) => {
     </span>
   );
 };
-

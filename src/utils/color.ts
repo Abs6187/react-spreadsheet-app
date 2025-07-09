@@ -27,5 +27,3 @@ export const getStatusColor = (status: Status): string => {
       return "bg-gray-100 text-gray-800";
   }
 };
-
-
