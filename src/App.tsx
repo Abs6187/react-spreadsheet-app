@@ -13,12 +13,12 @@ function App() {
   } = useSpreadsheet();
 
   return (
-    <div className="h-screen flex flex-col bg-white">
+    <div className="h-screen flex flex-col bg-white font-sans">
       {/* Top Header */}
       <header className="bg-white border-b border-gray-200 px-4 py-2 flex items-center justify-between">
         <div className="flex items-center space-x-2">
-          <div className="w-6 h-6 bg-green-500 rounded-sm flex items-center justify-center">
-            <span className="text-white text-xs font-bold">📊</span>
+          <div className="w-6 h-6 bg-gray-200 rounded-sm flex items-center justify-center">
+            <span className="text-gray-600 text-xs font-bold">📊</span>
           </div>
           <span className="text-sm text-gray-500">WorkSpace &gt; Folder 2 &gt;</span>
           <h1 className="text-lg font-semibold text-gray-900">Spreadsheet 3</h1>
@@ -87,7 +87,7 @@ function App() {
 
       {/* Action Buttons Row */}
       <div className="bg-white border-b border-gray-200 px-4 py-2 flex items-center space-x-2">
-        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-blue-100 text-blue-700 rounded">
+        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-customBlue-100 text-customBlue-700 rounded">
           <span>🔗</span>
           <span>Q3 Financial Overview</span>
           <span>❤️</span>
@@ -97,12 +97,12 @@ function App() {
           <span>ABC</span>
           <span>...</span>
         </button>
-        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-purple-100 text-purple-700 rounded">
+        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-customPurple-100 text-customPurple-700 rounded">
           <span>❓</span>
           <span>Answer a question</span>
           <span>...</span>
         </button>
-        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-orange-100 text-orange-700 rounded">
+        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-customOrange-100 text-customOrange-700 rounded">
           <span>📋</span>
           <span>Extract</span>
           <span>...</span>
@@ -135,3 +135,5 @@ function App() {
 }
 
 export default App;
+
+
