@@ -13,9 +13,8 @@ export const Tag: React.FC<TagProps> = ({ value, type }) => {
     : getStatusColor(value as Status);
 
   return (
-    <span className={`inline-block px-2 py-1 text-xs font-medium rounded-md ${colorClass}`}>
+    <span className={`inline-block px-2 py-1 text-xs font-medium rounded ${colorClass}`}>
       {value}
     </span>
   );
 };
-

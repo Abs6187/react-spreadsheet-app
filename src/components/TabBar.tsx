@@ -18,18 +18,18 @@ export const TabBar: React.FC<TabBarProps> = ({
   const predefinedTabs = ['All Orders', 'Pending', 'Reviewed', 'Arrived'];
 
   return (
-    <div className="flex items-center bg-gray-100 border-t border-gray-300 px-4 py-2">
+    <div className="flex items-center bg-white border-t border-gray-200 px-4 py-0">
       {predefinedTabs.map((tabName) => {
-        const sheet = sheets.find(s => s.name === tabName);
-        const isActive = sheet ? sheet.id === activeSheetId : false;
+        const sheet = sheets.find(s => s.name === tabName) || sheets[0];
+        const isActive = sheet.id === activeSheetId;
         return (
           <button
             key={tabName}
-            onClick={() => sheet && onSheetSelect(sheet.id)}
-            className={`px-4 py-2 text-sm font-medium border-r border-gray-300 hover:bg-gray-200 ${
+            onClick={() => onSheetSelect(sheet.id)}
+            className={`px-4 py-2 text-sm font-medium border-r border-gray-200 hover:bg-gray-50 ${
               isActive
-                ? 'bg-white text-gray-900 border-t-2 border-blue-500 -mb-px' // Active tab styling
-                : 'bg-gray-100 text-gray-600'
+                ? 'bg-white text-gray-900 border-b-2 border-blue-500'
+                : 'bg-gray-50 text-gray-600'
             }`}
           >
             {tabName}
@@ -38,7 +38,7 @@ export const TabBar: React.FC<TabBarProps> = ({
       })}
       <button
         onClick={onAddSheet}
-        className="px-3 py-2 text-gray-600 hover:bg-gray-200 hover:text-gray-900"
+        className="px-3 py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900"
         title="Add new sheet"
       >
         <PlusIcon className="w-4 h-4" />
@@ -46,4 +46,3 @@ export const TabBar: React.FC<TabBarProps> = ({
     </div>
   );
 };
-

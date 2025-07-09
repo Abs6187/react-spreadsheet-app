@@ -13,57 +13,103 @@ function App() {
   } = useSpreadsheet();
 
   return (
-    <div className="h-screen flex flex-col">
-      <header className="bg-customGray-900 text-white px-4 py-2 flex items-center justify-between">
-        <div className="flex items-center space-x-4">
-          <span className="text-sm text-customGray-400">WorkSpace &gt; Folder 2 &gt;</span>
-          <h1 className="text-lg font-semibold">Spreadsheet 3</h1>
+    <div className="h-screen flex flex-col bg-white">
+      {/* Top Header */}
+      <header className="bg-white border-b border-gray-200 px-4 py-2 flex items-center justify-between">
+        <div className="flex items-center space-x-2">
+          <div className="w-6 h-6 bg-green-500 rounded-sm flex items-center justify-center">
+            <span className="text-white text-xs font-bold">📊</span>
+          </div>
+          <span className="text-sm text-gray-500">WorkSpace &gt; Folder 2 &gt;</span>
+          <h1 className="text-lg font-semibold text-gray-900">Spreadsheet 3</h1>
+          <span className="text-gray-400">...</span>
         </div>
         <div className="flex items-center space-x-4">
-          <input
-            type="text"
-            placeholder="Search within sheet"
-            className="bg-customGray-700 text-white text-sm px-3 py-1 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
-          />
+          <div className="relative">
+            <input
+              type="text"
+              placeholder="Search within sheet"
+              className="bg-gray-100 text-gray-700 text-sm px-3 py-1 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 w-64"
+            />
+            <span className="absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400">🔍</span>
+          </div>
           <div className="flex items-center space-x-2">
-            <span className="text-sm">John Doe</span>
-            <img src="https://via.placeholder.com/30" alt="User Avatar" className="w-8 h-8 rounded-full" />
+            <span className="w-6 h-6 bg-gray-300 rounded-full flex items-center justify-center text-xs">3</span>
+            <span className="text-sm text-gray-700">John Doe</span>
+            <img src="https://via.placeholder.com/32" alt="User Avatar" className="w-8 h-8 rounded-full" />
           </div>
         </div>
       </header>
 
-      <div className="bg-customGray-800 text-white px-4 py-2 flex items-center justify-between">
-        <div className="flex items-center space-x-4">
-          <button className="flex items-center space-x-1 px-3 py-1 rounded-md hover:bg-customGray-700">
-            <span className="text-sm">Tool bar</span>
+      {/* Toolbar */}
+      <div className="bg-gray-50 border-b border-gray-200 px-4 py-2 flex items-center justify-between">
+        <div className="flex items-center space-x-1">
+          <button className="flex items-center space-x-1 px-3 py-1 text-sm text-gray-700 hover:bg-gray-200 rounded">
+            <span>📋</span>
+            <span>Tool bar</span>
           </button>
-          <button className="flex items-center space-x-1 px-3 py-1 rounded-md hover:bg-customGray-700">
-            <span className="text-sm">Hide fields</span>
+          <button className="flex items-center space-x-1 px-3 py-1 text-sm text-gray-700 hover:bg-gray-200 rounded">
+            <span>👁️</span>
+            <span>Hide fields</span>
           </button>
-          <button className="flex items-center space-x-1 px-3 py-1 rounded-md hover:bg-customGray-700">
-            <span className="text-sm">Sort</span>
+          <button className="flex items-center space-x-1 px-3 py-1 text-sm text-gray-700 hover:bg-gray-200 rounded">
+            <span>🔄</span>
+            <span>Sort</span>
           </button>
-          <button className="flex items-center space-x-1 px-3 py-1 rounded-md hover:bg-customGray-700">
-            <span className="text-sm">Filter</span>
+          <button className="flex items-center space-x-1 px-3 py-1 text-sm text-gray-700 hover:bg-gray-200 rounded">
+            <span>🔽</span>
+            <span>Filter</span>
           </button>
-          <button className="flex items-center space-x-1 px-3 py-1 rounded-md hover:bg-customGray-700">
-            <span className="text-sm">Cell view</span>
-          </button>
-        </div>
-        <div className="flex items-center space-x-4">
-          <button className="flex items-center space-x-1 px-3 py-1 rounded-md hover:bg-customGray-700">
-            <span className="text-sm">Import</span>
-          </button>
-          <button className="flex items-center space-x-1 px-3 py-1 rounded-md hover:bg-customGray-700">
-            <span className="text-sm">Export</span>
-          </button>
-          <button className="flex items-center space-x-1 px-3 py-1 rounded-md hover:bg-customGray-700">
-            <span className="text-sm">Share</span>
-          </button>
-          <button className="flex items-center space-x-1 px-3 py-1 rounded-md bg-customGreen-500 hover:bg-customGreen-600">
-            <span className="text-sm">New Action</span>
+          <button className="flex items-center space-x-1 px-3 py-1 text-sm text-gray-700 hover:bg-gray-200 rounded">
+            <span>📱</span>
+            <span>Cell view</span>
           </button>
         </div>
+        <div className="flex items-center space-x-2">
+          <button className="flex items-center space-x-1 px-3 py-1 text-sm text-gray-700 hover:bg-gray-200 rounded">
+            <span>📥</span>
+            <span>Import</span>
+          </button>
+          <button className="flex items-center space-x-1 px-3 py-1 text-sm text-gray-700 hover:bg-gray-200 rounded">
+            <span>📤</span>
+            <span>Export</span>
+          </button>
+          <button className="flex items-center space-x-1 px-3 py-1 text-sm text-gray-700 hover:bg-gray-200 rounded">
+            <span>🔗</span>
+            <span>Share</span>
+          </button>
+          <button className="flex items-center space-x-1 px-3 py-1 text-sm text-white bg-green-600 hover:bg-green-700 rounded">
+            <span>➕</span>
+            <span>New Action</span>
+          </button>
+        </div>
+      </div>
+
+      {/* Action Buttons Row */}
+      <div className="bg-white border-b border-gray-200 px-4 py-2 flex items-center space-x-2">
+        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-blue-100 text-blue-700 rounded">
+          <span>🔗</span>
+          <span>Q3 Financial Overview</span>
+          <span>❤️</span>
+        </button>
+        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded">
+          <span>📊</span>
+          <span>ABC</span>
+          <span>...</span>
+        </button>
+        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-purple-100 text-purple-700 rounded">
+          <span>❓</span>
+          <span>Answer a question</span>
+          <span>...</span>
+        </button>
+        <button className="flex items-center space-x-1 px-3 py-1 text-sm bg-orange-100 text-orange-700 rounded">
+          <span>📋</span>
+          <span>Extract</span>
+          <span>...</span>
+        </button>
+        <button className="w-8 h-8 bg-gray-100 hover:bg-gray-200 rounded flex items-center justify-center">
+          <span className="text-gray-600">+</span>
+        </button>
       </div>
 
       <div className="flex-1 flex flex-col overflow-hidden">
@@ -80,7 +126,8 @@ function App() {
           onAddSheet={addSheet}
         />
       </div>
-      <footer className="bg-customGray-900 text-white text-center py-2 text-xs">
+      
+      <footer className="bg-white border-t border-gray-200 text-center py-2 text-xs text-gray-500">
         Developed by MAYANK DAS Bairagi
       </footer>
     </div>
@@ -88,4 +135,3 @@ function App() {
 }
 
 export default App;
-

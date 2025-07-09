@@ -8,17 +8,18 @@ module.exports = {
     extend: {
       colors: {
         priority: {
-          low: '#10b981',
-          medium: '#f59e0b',
-          high: '#ef4444',
+          low: '#dcfce7',
+          medium: '#fef3c7',
+          high: '#fee2e2',
         },
         status: {
-          'in-process': '#fcd34d',
-          'need-to-start': '#d1d5db',
-          'complete': '#a7f3d0',
-          'blocked': '#fca5a5',
+          'in-process': '#fef3c7',
+          'need-to-start': '#f3f4f6',
+          'complete': '#dcfce7',
+          'blocked': '#fee2e2',
         },
         customGray: {
+          50: '#f9fafb',
           100: '#f3f4f6',
           200: '#e5e7eb',
           300: '#d1d5db',
@@ -31,16 +32,10 @@ module.exports = {
         },
         customGreen: {
           500: '#22c55e',
-        },
-        customPurple: {
-          500: '#8b5cf6',
-        },
-        customOrange: {
-          500: '#f97316',
+          600: '#16a34a',
         },
       }
     },
   },
   plugins: [],
 }
-
